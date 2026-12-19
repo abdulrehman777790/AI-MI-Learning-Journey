@@ -15,9 +15,7 @@ My Learning Goals
 
 Daily Progress
 
-Day| Topic| Status
-Day 01| Introduction to Python| Completed
-Day 02| Variables and Data Types| Upcoming
+
 
 Practice Platform
 
